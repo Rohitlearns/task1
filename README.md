@@ -1,0 +1,1 @@
+I built a mini business website that looks professional on desktop and adapts to mobile screens. It combines semantic HTML with modern CSS techniques (Flexbox + Grid) for layout, plus media queries for responsiveness.
